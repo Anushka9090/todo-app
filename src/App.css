@@ -36,3 +36,45 @@
     transform: rotate(360deg);
   }
 } */
+body {
+  background: #f0f2f5;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  margin: 50px auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input {
+  padding: 8px;
+  width: 200px;
+  margin-right: 5px;
+}
+
+button {
+  padding: 6px 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  background: #eee;
+  padding: 8px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
